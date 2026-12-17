@@ -1,0 +1,2 @@
+# CPython 3.10+ (64-bit Windows). No third-party Python packages.
+# NVML comes with the NVIDIA driver. See README.md for the optional Lenovo helper.
